@@ -1,6 +1,6 @@
 # Welcome to the imixs-adapters wiki!
 
-The 'imixs-adapers' project contains different technolgies to adapt services and software platforms into the imixs-workflow. The project is split into severals modules. Each modul provides differnt connectors and technolgies. The common-adapers provide some general technologies to be used for defelopment.
+The 'imixs-adapers' project contains different technologies to adapt services and software platforms into the imixs-workflow. The project is split into several modules. Each module provides different connectors and technologies. The common-adapters provide some general technologies to be used for development.
 
 # Testing
 The 'imixs-adapters' project provides several default settings for an easy setup of junit tests. The parent pom.xml contains the JUnit and Mockito Dependencies. 
