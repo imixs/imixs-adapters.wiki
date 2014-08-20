@@ -36,12 +36,21 @@ To access the magento host it is necessary to configure the magento rest api and
 The access-key and access-secret need to be entered into the imixs.porperties file to run further tests.
 
 
+
 ## MagentoService EJB
 
 The EJB org.imixs.workflow.magento.MagentoService provides serveral methods to access the Magento Rest API. 
 The service EJB is also used by the MagentoPlugin class.
 The service initialize the OAuth Data to access the Magento Web Service Rest API. There for the EJB uses the [Scribe library](https://github.com/fernandezpablo85/scribe-java). The configuration can be stored in a config Entity 'ConfigMagento' or in the imixs.properties file. The configuration is read during the @PostConstruct call back method.
 The method getService() returns a OAuthService object which can be used to interact in a flexible way with the OAuth Service.
+
+## MagentoPlugin
+
+The class org.imixs.workflow.magento.MagentoPlugin synchronizes the Order Data of a worktiem and creates the following workitem attributes:
+
+* txtMagentoCustomer=magento customer name (First- and Lastname)
+* txtMagentoCustomerEmail = E-Mail address of customer
+* txtMagentoOrderID = Order id of magento order
   
 ## MagentoSchedulerService
 
