@@ -48,3 +48,5 @@ The method getService() returns a OAuthService object which can be used to inter
 
 The EJB MagentoCache provides a caching mechanism to cache products and customer entities. This EJB is used by the MagentoService. 
 The config property 'magento.cache.refresh' defines the maximal time in seconds a magento object is cached. If an object is older then the refresh time the object will be refetched by the MagentoService. 
+
+    magento.cache.refresh=600
