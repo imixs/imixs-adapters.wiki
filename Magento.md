@@ -1,6 +1,6 @@
 # Magento Adapter
 
-The **Imixs-Magento-Adapter** is a connector module providing a set of classes to connect to the Ecommerce Softwareplattform Magento. The module connects Imixs-Workflow with the [Magento Rest API](http://www.magentocommerce.com/api/rest/introduction.html). For authentication Magento uses the OAuth 1.0.a protocol. See the [Magento API documentation](http://www.magentocommerce.com/api/rest/introduction.htm) for further information.
+The **Imixs-Magento-Adapter** is a connector module providing a set of classes to connect to the Ecommerce Softwareplattform Magento. The module connects Imixs-Workflow with the [Magento Rest API](http://www.magentocommerce.com/api/rest/introduction.html). For authentication Magento uses the OAuth 1.0.a protocol. See the [Magento API documentation](http://www.magentocommerce.com/api/rest/introduction.html) for further information.
 
 The **Imixs-Magento-Adapter** provides Java Beans to connect with the Magento Rest API. The MagentoService EJB provides a set of methods to be used by any business application based on the Imixs Marty project. To integrate a business process with Magento the MagentoPlugin can be added into a Imixs Workflow Model. 
 
