@@ -57,6 +57,11 @@ The class org.imixs.workflow.magento.MagentoPlugin synchronizes the Order Data o
 The MagentoSchedulerService implements a Timer EJB to import order items from Magento. The EJB can be configured throug the config entity 'Type=ConfigMagento'. 
 The JSF page /pages/admin/magento.xthml and the MagentoController provides a way to easy configure the timer.
 
+### The OrderID
+If a workitem is based on the import of a magento order the order id is stored in the property 'txtName' in the following format:
+
+    magento:order:ID
+
 
 
 ## MagentoCache
