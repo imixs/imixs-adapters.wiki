@@ -34,3 +34,8 @@ To access the magento host it is necessary to configure the magento rest api and
        secret=19002a261f4b42a0d4b86388757fa2b4
 
 The access-key and access-secret need to be entered into the imixs.porperties file to run further tests.
+
+
+## Caching
+
+The EJB MagentoCache provides a caching mechanism to cache products and customer entities. This EJB is used by the f
