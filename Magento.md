@@ -44,6 +44,13 @@ The service EJB is also used by the MagentoPlugin class.
 The service initialize the OAuth Data to access the Magento Web Service Rest API. There for the EJB uses the [Scribe library](https://github.com/fernandezpablo85/scribe-java). The configuration can be stored in a config Entity 'ConfigMagento' or in the imixs.properties file. The configuration is read during the @PostConstruct call back method.
 The method getService() returns a OAuthService object which can be used to interact in a flexible way with the OAuth Service.
 
+### The OrderID
+If a workitem is based on the import of a magento order the order id is stored in the property 'txtName' in the following format:
+
+    magento:order:ID
+
+All properties of the magento order are stored in properties with the prafix 'm_'.
+
 ## MagentoPlugin
 
 The class org.imixs.workflow.magento.MagentoPlugin synchronizes the Order Data of a worktiem and creates the following workitem attributes:
@@ -56,11 +63,6 @@ The class org.imixs.workflow.magento.MagentoPlugin synchronizes the Order Data o
 
 The MagentoSchedulerService implements a Timer EJB to import order items from Magento. The EJB can be configured throug the config entity 'Type=ConfigMagento'. 
 The JSF page /pages/admin/magento.xthml and the MagentoController provides a way to easy configure the timer.
-
-### The OrderID
-If a workitem is based on the import of a magento order the order id is stored in the property 'txtName' in the following format:
-
-    magento:order:ID
 
 
 
