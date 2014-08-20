@@ -43,10 +43,18 @@ The service EJB is also used by the MagentoPlugin class.
 The service initialize the OAuth Data to access the Magento Web Service Rest API. There for the EJB uses the [Scribe library](https://github.com/fernandezpablo85/scribe-java). The configuration can be stored in a config Entity 'ConfigMagento' or in the imixs.properties file. The configuration is read during the @PostConstruct call back method.
 The method getService() returns a OAuthService object which can be used to interact in a flexible way with the OAuth Service.
   
+## MagentoSchedulerService
 
-## Caching
+The MagentoSchedulerService implements a Timer EJB to import order items from Magento. The EJB can be configured throug the config entity 'Type=ConfigMagento'. 
+The JSF page /pages/admin/magento.xthml and the MagentoController provides a way to easy configure the timer.
+
+
+
+## MagentoCache
 
 The EJB MagentoCache provides a caching mechanism to cache products and customer entities. This EJB is used by the MagentoService. 
 The config property 'magento.cache.refresh' defines the maximal time in seconds a magento object is cached. If an object is older then the refresh time the object will be refetched by the MagentoService. 
 
     magento.cache.refresh=600
+
+The method flush() provides a way to force the flush of older items. This method is called automatically by the MagentoScheduelerService.
