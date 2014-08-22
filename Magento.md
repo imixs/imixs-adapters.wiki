@@ -64,9 +64,26 @@ All properties of the magento order are stored in properties with the prafix 'm_
 
 The class org.imixs.workflow.magento.MagentoPlugin synchronizes the Order Data of a worktiem and creates the following workitem attributes:
 
-* txtMagentoCustomer=magento customer name (First- and Lastname)
+* txtMagentoCustomer=combined magento customer name (First- and Lastname)
 * txtMagentoCustomerEmail = E-Mail address of customer
 * txtMagentoOrderID = Order id of magento order
+
+* txtMagentoBillingFirstname = Firstname of Billing address
+* txtMagentoBillingLastname = Lastname of Billing address
+* txtMagentoBillingTelephone = telephone of Billing address
+* txtMagentoBillingCompany = company of Billing address
+* txtMagentoBillingstreet = String of Billing address
+* txtMagentoBillingPostcode = Postcode of Billing address
+* txtMagentoBillingCity = City of Billing address
+
+* txtMagentoShippingFirstname = Firstname of Shipping address
+* txtMagentoShippingLastname = Lastname of Shipping address
+* txtMagentoShippingTelephone = telephone of Shipping address
+* txtMagentoShippingCompany = company of Shipping address
+* txtMagentoShippingstreet = String of Shipping address
+* txtMagentoShippingPostcode = Postcode of Shipping address
+* txtMagentoShippingCity = City of Shipping address
+
   
 ## MagentoSchedulerService
 
