@@ -2,6 +2,11 @@
 
 The **Imixs-Magento-Adapter** is a connector module providing a set of classes to connect to the Ecommerce Softwareplattform Magento. Magento provides two different WebService Interfaces. The [Magento Rest API](http://www.magentocommerce.com/api/rest/introduction.html) for a simple Rest Service based on a the OAuth 1.0.a protocol and the [Magento SOAP API](http://www.magentocommerce.com/api/soap/introduction.html) for a SOAP interface. 
 
+See details about the two client implmentations here:
+
+* [Rest Client](Magento Rest Client)
+* [Soap Client](Magento Soap Client)
+
 The **Imixs-Magento-Adapter** can used both client types. Which type is used can be configured by the imixs.property file or the imixs PropertyService . 
 
     ##############################
