@@ -7,7 +7,7 @@ See details about the two client implmentations here:
 * [Rest Client](Magento Rest Client)
 * [Soap Client](Magento Soap Client)
 
-The **Imixs-Magento-Adapter** can used both client types. Which type is used can be configured by the imixs.property file or the imixs PropertyService . 
+The **Imixs-Magento-Adapter** can use both client types. Which type is used can be configured by the imixs.property file or the imixs PropertyService . 
 
     ##############################
     # Magento REST Service Configuration 
@@ -20,7 +20,7 @@ The **Imixs-Magento-Adapter** can used both client types. Which type is used can
 
 
 
-### The OrderID
+## The OrderID
 If a workitem is based on the import of a magento order the order id is stored in the property 'txtName' in the following format:
 
     magento:order:ID
