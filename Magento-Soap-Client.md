@@ -1,0 +1,1 @@
+The **MagentoSoapClient** can be used to access the Magento Web Services API through the SOAP protocol. The **MagentoSoapClient** uses Axis1.
