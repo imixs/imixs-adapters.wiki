@@ -7,17 +7,12 @@ See details about the two client implmentations here:
 * [Rest Client](Magento Rest Client)
 * [Soap Client](Magento Soap Client)
 
-The **Imixs-Magento-Adapter** can use both client types. Which type is used can be configured by the imixs.property file or the imixs PropertyService . 
+The **Imixs-Magento-Adapter** can use both client types. The MagentoService EJB provides methods to request both clients.
 
-    ##############################
-    # Magento REST Service Configuration 
-    ##############################
-    # magento host
-    ......
-    
-    # optional 
-    magento.debug=true
+## Configuration
 
+The Imixs-Magento-Adapter provides multiple configurations. So with one Workflow Instance multiple instances of Magento Shop systems can be connected.
+A configuration document contains all necessary information to connect to a shop via the Rest API or the SOAP API. The configuration entity type is 'magento' and the property 'txtName' holds a unique name for a specific shop configuration.
 
 
 ## The OrderID
