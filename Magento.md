@@ -53,7 +53,8 @@ The MagentoSchedulerService implements a Timer EJB to import order items from a 
 The JSF page /pages/admin/magento.xthml and the MagentoController provides a way to easy configure the timer in the web frontend of Imixs-Office-Workflow for a specific Shop system. The Imixs-Magento-Adaper provides multiple configurations. So for each shop system a configuration can be created. The MagentoSchedulerService checks all configurations and run an import for each shop system.
 
 ### Workflow Model
-When a new order is imported or updated the scheduler calls the activityID 800. This activity should be defined in every status the order should be updated.
+When a new order is imported or updated the scheduler calls the activityID 800. This activity should be defined in every status the order should be updated. 
+Each new created workitem hols a reference to the magento shop configuration in the property 'txtMagentoConfiguration'. This reference is necessary to lookup the corresponding shop configuration if a Plugin need to reconnect to the shop. 
 
 
 
