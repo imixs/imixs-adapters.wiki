@@ -70,3 +70,15 @@ The config property 'magento.cache.refresh' defines the maximal time in seconds 
 
 The method flush() provides a way to force the flush of older items. This method is called automatically by the MagentoScheduelerService. 
 To clear the cache the method clear() can be called.
+
+
+## MagentoStatusPlugin
+
+With the org.imixs.workflow.magento.MagentoStatusPlugin it is possibel to send comments and status changes back to magento. The Plugin can be configured by the Activity Result. 
+
+* txtMagentoStatus - new state
+* txtMagentoComment - optional comment
+*  keyMagentoNotify - indicates if a customer notification should be send
+
+The plugin uses the SOAPClient to send a comment with a new state
+ 
