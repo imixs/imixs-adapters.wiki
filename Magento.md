@@ -77,6 +77,12 @@ With the org.imixs.workflow.magento.MagentoStatusPlugin it is possibel to send c
 * txtMagentoComment - optional comment
 * keyMagentoNotify - indicates if a customer notification should be send
 
+**Example:**
+
+    <item name="txtMagentoStatus">complete</item>
+    <item name="txtMagentoComment">some comment</item>
+    <item name="keyMagentoNotify">true</item>
+
 The plugin uses the SOAPClient to send a comment with a new state
  
 List of Status codes:
