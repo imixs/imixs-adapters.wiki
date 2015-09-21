@@ -9,6 +9,56 @@ See details about the two client implmentations here:
 
 The **Imixs-Magento-Adapter** can use both client types. The MagentoService EJB provides methods to request both clients.
 
+## Deployment
+For deployment of the **Imixs-Magento-Adapter** you can simply add the following maven dependency into your EJB module:
+
+	<dependencies>
+ 		<dependency>
+			<groupId>org.imixs.workflow</groupId>
+			<artifactId>imixs-workflow-engine</artifactId>
+		</dependency>
+		<!-- magento -->
+		<dependency>
+			<groupId>org.imixs.workflow</groupId>
+			<artifactId>imixs-adapters-magento-ejb</artifactId>
+		</dependency>
+		<dependency>
+			<groupId>org.apache.axis</groupId>
+			<artifactId>axis</artifactId>
+			<scope>provided</scope>
+		</dependency>		
+		<dependency>
+			<groupId>org.apache.axis</groupId>
+			<artifactId>axis-jaxrpc</artifactId>
+			<scope>provided</scope>
+		</dependency>
+		<dependency>
+			<groupId>commons-discovery</groupId>
+			<artifactId>commons-discovery</artifactId>
+			<scope>provided</scope>
+		</dependency>
+		<dependency>
+			<groupId>wsdl4j</groupId>
+			<artifactId>wsdl4j</artifactId>
+			<scope>provided</scope>
+		</dependency>
+	</dependencies>	
+
+
+In the ejb-jar.xml descriptor of the EJB module add the following session bean configuration:
+
+	<!-- Magento Service Refs -->
+	<session>
+			<ejb-name>MagentoCache</ejb-name>
+			<ejb-class>org.imixs.workflow.magento.MagentoCache</ejb-class>
+			<session-type>Stateless</session-type>
+			<ejb-ref>
+                    <ejb-ref-name>ejb/ConfigService</ejb-ref-name>
+                    <ejb-ref-type>Session</ejb-ref-type>
+                    <remote>org.imixs.marty.ejb.ConfigService</remote>
+            </ejb-ref>
+	</session>
+
 ## Configuration
 
 The Imixs-Magento-Adapter provides multiple configurations. So with one Workflow Instance multiple instances of Magento Shop systems can be connected.
