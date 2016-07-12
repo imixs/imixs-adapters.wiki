@@ -1,9 +1,7 @@
-# Lucene Search
-
 Imixs-office-Workflow uses the imixs lucene project for fulltext search.
 See details about the Imixs Lucene Adapter project [here](https://github.com/imixs/imixs-adapters). 
 
-## Default settings
+## The Default settings
 
 The Imixs Lucene Adapter project provides two EJBs 
 
@@ -17,7 +15,7 @@ The default operator for the Lucene Adaper Project is set to 'AND'. This is a di
 
     lucene.defaultOperator=OR
 
-## Configuration
+### Configuration
 
 The following parameters can be provided in the imixs.properties file:
 
