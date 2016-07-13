@@ -56,21 +56,21 @@ Also the phrase
     europe/berlin
 
 will start a search for the keyword 'europe/berlin'. 
-This sometimes leads to an unexpected search result, because the Imixs LuceneUpdateService is using the 'ClassicAnalyzer' per default to create the luncene index. And this analyzer will splitt 'europe/berlin' into ''europe' and 'berlin'.  If you need to seach for an exact keyoword you need to add the corresponding field into the imixs.property value 'lucence.indexFieldListNoAnalyze'. This will a document field with the exact keyword independent form the content and it will not be splitt up by the ClassicAnalyzer. But in this case you need to specfiy the document field also in your query. See the following example:
+This sometimes leads to an unexpected search result, because the Imixs LuceneUpdateService is using the 'ClassicAnalyzer' per default to create the luncene index. And this analyzer will splitt 'europe/berlin' into ''europe' and 'berlin'.  If you need to seach for an exact keyoword you need to add the corresponding field into the imixs.property value 'lucence.indexFieldListNoAnalyze'. This will create a document field with the exact keyword independent form the content and it will not be split up by the ClassicAnalyzer. But in this case you need to specify the document field also in your query. See the following example:
 
     (_country:europe\/berlin)
 
 This lucene search query will search for the keyword 'europe/berlin' in the document field '_country'.
 
-Note: All other content of a workitem will typically be stored into the document field 'content' and analyzed by the ClassicAnalyer which will as explained before split up the keyword into two separate words. 
+**Note:** All other content of a workitem will typically be stored into the document field 'content' and analyzed by the ClassicAnalyer which will - as explained before - split up the keyword into two separate words. 
 
 ### Normalze a Search Term. 
 The Imixs LuceneSearchService provides a static method 'normalizeSearchTerm'. This method can be used to split up a search term in separate phrases in the same way as the term would be split up by the Lucene ClassicAnalyzer. 
-So the search term:
+So for example the search term:
 
     europe/berlin
 
-will be modified by this method into 
+will be modified by this method into: 
 
     europe berlin
 
