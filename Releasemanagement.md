@@ -10,7 +10,7 @@ The current development release is located in the master branch. If a version is
 A new release may not contain any snapshot dependencies from imixs-workflow components!
 Patches of an already release version are managed in a release branch with the major and minor version number. 
 
-#Create a release 
+# Create a release 
 To create a new release follow these steps:
 
 1. Switch into the master branch
@@ -27,7 +27,7 @@ maven command:
 Finally remove the maven release prepare and backup pom files and push the udpated pom.xml to GitHub
 
 
-##Deploy Artifacts on GitHub
+## Deploy Artifacts on GitHub
 The GitHub repo 'imixs-mvn-repo' provides a maven repository holding the releases for the marty project. 
 To deploy the imixs-adapter artifacts into the GitHub repo switch to the latest tag version and call the maven command:
 
